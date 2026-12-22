@@ -1,0 +1,26 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+
+    <div class="footer-id">
+      <strong>{{ site.author.name }}</strong><br>
+      {{ site.author.position }}, {{ site.author.institution }}<br>
+      {{ site.author.location }}
+    </div>
+
+    <div class="footer-links">
+      <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a><br>
+      <a href="mailto:{{ site.author.email_alt }}">{{ site.author.email_alt }}</a>
+      <div class="footer-icons">
+        <a href="{{ site.author.github }}" target="_blank" rel="noopener">GitHub</a>
+        <a href="{{ site.author.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
+        {%- if site.author.scholar %}<a href="{{ site.author.scholar }}" target="_blank" rel="noopener">Scholar</a>{% endif %}
+        <a href="{{ site.author.cv | relative_url }}" target="_blank" rel="noopener">CV</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="wrap footer-base">
+    <span>&copy; {{ site.time | date: "%Y" }} {{ site.author.name }}</span>
+  </div>
+</footer>

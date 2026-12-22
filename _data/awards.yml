@@ -1,0 +1,72 @@
+# `rank` is printed on the right. Leave it out for awards without one.
+
+- year: 2025
+  title: CSIR-NET (JRF), Mathematical Sciences
+  org: Council of Scientific and Industrial Research
+  rank: AIR 18
+  note: 99.93 percentile
+
+- year: 2025
+  title: GATE Statistics (ST)
+  org: IIT Roorkee
+  rank: AIR 3
+
+- year: 2025
+  title: GATE Data Science and Artificial Intelligence (DA)
+  org: IIT Roorkee
+  rank: AIR 129
+
+- year: 2025
+  title: Rising Star of the Quarter (Q3)
+  org: Datakulture, Sedin Technologies
+
+- year: 2025
+  title: Third place, Winter School on Deep Learning assessment
+  org: Indian Statistical Institute
+
+- year: 2024
+  title: IIT JAM – Mathematical Statistics
+  org: IIT Madras
+  rank: AIR 11
+
+- year: 2024
+  title: ISI M.Stat. Admission Test
+  org: Indian Statistical Institute
+  rank: AIR 27
+
+- year: 2024
+  title: Top 6 finalist, Hackfest
+  org: Novo Nordisk
+  note: "Presented “Integrating Multi-Format Data through Visualisations”"
+
+- year: 2024
+  title: Gold Medal (top 1%), Python for Data Science
+  org: NPTEL, IIT Madras
+
+- year: 2023
+  title: IIT JAM – Mathematical Statistics
+  org: IIT Madras
+  rank: AIR 100
+
+- year: 2023
+  title: ISI M.Stat. Admission Test
+  org: Indian Statistical Institute
+  rank: AIR 33
+
+- year: 2023
+  title: CUET-PG Statistics
+  org: National Testing Agency
+  rank: AIR 1
+
+- year: 2023
+  title: M.Sc. Mathematics entrance
+  org: IISER Kolkata
+  rank: Top 12 nationally
+
+- year: 2023
+  title: University Topper in Statistics
+  org: University of Calcutta
+
+- year: 2023
+  title: Outstanding Achievement Award
+  org: Maulana Azad College, IQAC

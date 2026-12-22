@@ -1,0 +1,35 @@
+- course: Agentic Systems and Design
+  role: Teaching Associate
+  org: IIT Roorkee
+  org_url: https://www.masaischool.com/program/iit-roorkee/agentic-systems-design
+  dates: Spring 2026
+  summary: >-
+    Autonomous agents, tool-augmented LLMs and multi-agent coordination.
+    Assignment design, evaluation, and mentoring students through system
+    architecture and deployment of agent-based systems.
+
+- course: Minor in Artificial Intelligence
+  role: Teaching Assistant
+  org: IIT Ropar
+  org_url: https://www.linkedin.com/school/minorinai-iitropar/
+  dates: Nov 2024 – Nov 2025
+  summary: >-
+    Probability, linear algebra and AI foundations. Ran problem-solving
+    sessions and mentored students in statistical programming with R and Python.
+
+- course: Linear Algebra and its Applications
+  role: Teaching Assistant
+  org: Chennai Mathematical Institute
+  org_url: https://www.cmi.ac.in/
+  dates: Spring 2025
+  summary: >-
+    Tutorials and coursework support on matrix methods and their applications.
+
+- course: Probability and Statistics with R, Visualisation
+  role: Teaching Assistant
+  org: Chennai Mathematical Institute
+  org_url: https://www.cmi.ac.in/
+  dates: Autumn 2024
+  summary: >-
+    Tutorial sessions on statistical modelling and data analysis, working with
+    Prof. Sourish Das and Prof. Kavita Sutar.

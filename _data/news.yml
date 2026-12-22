@@ -1,0 +1,57 @@
+# Newest first. The home page shows the first five; /research/ shows all.
+# `date` is free text — whatever you want printed in the bracket.
+# Check the months on the top four: I used December 2026 as a placeholder.
+
+- date: Dec 2026
+  text: >-
+    Joined the organizing committee of the 6th International Workshop on Recent
+    Trends of Internet of Softwarized Things (IoST-6G&B) at
+    <strong>COMSNETS 2027</strong>.
+
+- date: Dec 2026
+  text: >-
+    <strong>GeoMVP</strong> accepted at <strong>IRIS 2027</strong> for poster
+    presentation, with proceedings under consideration in Springer LNEE.
+
+- date: Dec 2026
+  text: >-
+    <strong>Eavesdropper</strong> accepted for <strong>oral presentation</strong>
+    at the IoST-6G&B workshop, COMSNETS 2027.
+
+- date: Dec 2026
+  text: >-
+    Co-presenting a three-hour tutorial on uncertainty quantification via
+    conformal prediction at <strong>ICVGIP 2026</strong>, with Tanujit
+    Chakraborty and Swarnadeep Datta.
+
+- date: Aug 2026
+  text: >-
+    Joined the <strong>Indian Institute of Science, Bengaluru</strong> as a PhD
+    student in Brain, Computation and Data Science, advised by Prof. Sriram
+    Ganapathy and Prof. S. P. Arun.
+
+- date: Feb 2026
+  text: >-
+    Qualified <strong>CSIR-NET (JRF)</strong> with All India Rank 18 and a 99.93
+    percentile.
+
+- date: Jan 2026
+  text: >-
+    Joined <strong>IIT Roorkee</strong> as Teaching Associate for Agentic Systems
+    and Design.
+
+- date: Dec 2025
+  text: >-
+    Co-authored an article on
+    <a href="https://datakulture.com/blog/ozempic-vs-mounjaro/" target="_blank" rel="noopener">GLP-1
+    receptor agonists and weight loss</a> at Datakulture, Sedin Technologies.
+
+- date: Oct 2025
+  text: >-
+    Recognised as <strong>Rising Star of the Quarter (Q3 2025)</strong> at
+    Datakulture, Sedin Technologies.
+
+- date: Mar 2025
+  text: >-
+    Secured All India Rank 3 in <strong>GATE Statistics</strong> and All India
+    Rank 129 in <strong>GATE Data Science & AI</strong>.

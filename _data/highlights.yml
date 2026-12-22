@@ -1,0 +1,19 @@
+# Photo strip on the home page.
+#
+# This file is empty on purpose: the Highlights section does not render until
+# you add entries here, so the page never shows broken image boxes.
+#
+# To turn it on, drop your photos into assets/img/highlights/ and uncomment
+# the lines below. Landscape crops around 1200x900 look best.
+#
+# - image: /assets/img/highlights/ai-hour-talk.jpg
+#   caption: "Conformal prediction, The AI Hour, Vizuara AI Labs"
+#
+# - image: /assets/img/highlights/iasct-poster.jpg
+#   caption: "Poster session, IASCT conference"
+#
+# - image: /assets/img/highlights/casml.jpg
+#   caption: "CASML 2025, IISc Bengaluru"
+#
+# - image: /assets/img/highlights/national-maths-day.jpg
+#   caption: "National Mathematics Day seminar, Maulana Azad College"

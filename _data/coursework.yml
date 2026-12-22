@@ -1,0 +1,14 @@
+- label: Mathematics
+  items: "Mathematical Analysis and Methods, Linear Algebra and its Applications, Operations Research, Mathematical Finance"
+
+- label: Probability
+  items: "Probability Theory, Stochastic Processes"
+
+- label: Statistics
+  items: "Statistical Inference, Linear Models, Non-Parametric Statistics, Large Sample Theory, Sample Survey, Regression Techniques, Survival Analysis, Time Series, Multivariate Analysis"
+
+- label: Machine Learning & AI
+  items: "Data Mining and Machine Learning, Deep Learning, Reinforcement Learning, Natural Language Processing, Computer Vision"
+
+- label: Computing
+  items: "Programming and Data Structures using Python, Numerical Analysis, Design and Analysis of Algorithms, Monte Carlo Methods, Distributed Computing and Big Data"

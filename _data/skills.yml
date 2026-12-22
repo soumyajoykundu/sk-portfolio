@@ -1,0 +1,11 @@
+- label: Programming
+  items: "Python, R, SQL, Java, LaTeX"
+
+- label: Machine Learning
+  items: "PyTorch, TensorFlow, Scikit-learn, OpenCV, NLTK, spaCy"
+
+- label: Data & Analysis
+  items: "pandas, NumPy, Matplotlib, ggplot2, Power BI, EViews"
+
+- label: Tools
+  items: "Git, Docker, MongoDB"

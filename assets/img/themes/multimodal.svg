@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Image tiles and text lines meeting in a shared embedding space">
+  <style>
+    .st { fill:none; stroke:#1d4e6b; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+    .sf { fill:none; stroke:#1d4e6b; stroke-width:1.2; opacity:.35; }
+    .fl { fill:#1d4e6b; }
+    .fh { fill:#1d4e6b; opacity:.15; }
+    .fq { fill:#1d4e6b; opacity:.32; }
+    @media (prefers-color-scheme: dark) {
+      .st, .sf { stroke:#7fb4d4; }
+      .fl, .fh, .fq { fill:#7fb4d4; }
+    }
+  </style>
+
+  <!-- image tiles -->
+  <g class="st">
+    <rect x="26" y="52"  width="54" height="42" rx="3"/>
+    <rect x="26" y="106" width="54" height="42" rx="3"/>
+  </g>
+  <g class="fq">
+    <path d="M30 86 l13 -15 l11 12 l9 -8 l13 15 z"/>
+    <path d="M30 140 l15 -17 l12 13 l8 -7 l11 11 z"/>
+  </g>
+  <circle class="fl" cx="68" cy="63"  r="3.4"/>
+  <circle class="fl" cx="68" cy="117" r="3.4"/>
+
+  <!-- text lines -->
+  <g class="st" style="opacity:.9">
+    <path d="M320 58 H376"/>
+    <path d="M320 72 H364"/>
+    <path d="M320 86 H372"/>
+    <path d="M320 126 H376"/>
+    <path d="M320 140 H358"/>
+    <path d="M320 154 H370"/>
+  </g>
+
+  <!-- projections into the shared space -->
+  <g class="sf">
+    <path d="M82 73  C128 73  150 108 176 118"/>
+    <path d="M82 127 C128 127 152 124 176 122"/>
+    <path d="M316 72  C272 72  248 108 224 118"/>
+    <path d="M316 140 C272 140 248 126 224 122"/>
+  </g>
+
+  <!-- shared embedding space -->
+  <ellipse class="fh" cx="200" cy="120" rx="30" ry="30"/>
+  <circle class="sf" cx="200" cy="120" r="30"/>
+  <g class="fl">
+    <circle cx="190" cy="112" r="3.2"/>
+    <circle cx="208" cy="110" r="3.2"/>
+    <circle cx="196" cy="128" r="3.2"/>
+    <circle cx="212" cy="127" r="3.2"/>
+    <circle cx="202" cy="119" r="3.2"/>
+  </g>
+
+  <!-- alignment pairs -->
+  <g class="sf" style="opacity:.6">
+    <path d="M190 112 L208 110"/>
+    <path d="M196 128 L212 127"/>
+  </g>
+</svg>

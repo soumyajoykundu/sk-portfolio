@@ -1,0 +1,58 @@
+# Research themes shown as cards on the home page and expanded on /research/.
+# `image` points at an SVG in assets/img/themes/. Swap any of them for a figure
+# from one of your own papers when you have one you like.
+
+- id: neuro
+  title: Brain, Computation & Data Science
+  image: /assets/img/themes/neuro.svg
+  summary: >-
+    My doctoral work at IISc sits between computational neuroscience and machine
+    learning: using data-driven models to ask how neural signals encode
+    attention, perception and decision.
+  detail: >-
+    I am interested in what representations the brain actually uses, and in
+    whether the models we build to decode neural data tell us anything about
+    that. The questions that pull me in are the ones where a statistical
+    modelling choice turns into a claim about cognition.
+
+- id: uq
+  title: Statistical ML & Uncertainty Quantification
+  image: /assets/img/themes/uncertainty.svg
+  summary: >-
+    Prediction without a reliable error bar is half an answer. I work on
+    distribution-free uncertainty quantification, mainly conformal prediction,
+    and on where its guarantees hold up in practice.
+  detail: >-
+    Conformal prediction gives finite-sample coverage with almost no assumptions
+    about the model underneath, which makes it unusually portable. I co-present a
+    tutorial on it at ICVGIP 2026, and the same concerns run through my
+    forecasting work: a model that cannot say when it is out of its depth is
+    difficult to deploy.
+
+- id: multimodal
+  title: Multimodal & Vision–Language AI
+  image: /assets/img/themes/multimodal.svg
+  summary: >-
+    Building systems that read images and text in the same representational
+    space, from lightweight contrastive models to production pipelines for
+    document and dashboard understanding.
+  detail: >-
+    This ran through my time at Datakulture and continues in collaborative work
+    on view planning and 3D coverage. The recurring problem is alignment: getting
+    two modalities with very different structure into a shared space without
+    losing what made each one informative.
+
+- id: forecasting
+  title: Forecasting & Econometrics
+  image: /assets/img/themes/forecasting.svg
+  summary: >-
+    Diffusion models for new-product demand, and time-series econometrics for
+    macro-financial data. Both are about forecasting under uncertainty with
+    short samples.
+  detail: >-
+    At ForeML Lab I extended Bass diffusion models with physics-informed neural
+    networks so that innovation and imitation coefficients can vary over time
+    rather than staying fixed. Earlier, at the RBI, I found that classical
+    econometric models beat recurrent networks on small-sample exchange-rate
+    data, which is a result worth remembering whenever deep learning looks like
+    the obvious choice.

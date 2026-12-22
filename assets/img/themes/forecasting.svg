@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="A diffusion S-curve with a forecast fan">
+  <style>
+    .ax { fill:none; stroke:#1d4e6b; stroke-width:1.2; opacity:.35; }
+    .gl { fill:none; stroke:#1d4e6b; stroke-width:.8; opacity:.14; }
+    .fan{ fill:#1d4e6b; opacity:.13; }
+    .ln { fill:none; stroke:#1d4e6b; stroke-width:2.6; stroke-linecap:round; }
+    .pj { fill:none; stroke:#1d4e6b; stroke-width:1.8; stroke-linecap:round; stroke-dasharray:6 5; opacity:.7; }
+    .cut{ fill:none; stroke:#1d4e6b; stroke-width:1; opacity:.4; stroke-dasharray:3 4; }
+    .bar{ fill:#1d4e6b; opacity:.22; }
+    .dot{ fill:#1d4e6b; }
+    @media (prefers-color-scheme: dark) {
+      .ax, .gl, .ln, .pj, .cut { stroke:#7fb4d4; }
+      .fan, .bar, .dot { fill:#7fb4d4; }
+    }
+  </style>
+
+  <!-- gridlines -->
+  <g class="gl">
+    <path d="M44 68 H372"/>
+    <path d="M44 120 H372"/>
+    <path d="M44 172 H372"/>
+  </g>
+
+  <!-- adoption-rate bars under the curve -->
+  <g class="bar">
+    <rect x="72"  y="186" width="12" height="18" rx="1.5"/>
+    <rect x="98"  y="172" width="12" height="32" rx="1.5"/>
+    <rect x="124" y="150" width="12" height="54" rx="1.5"/>
+    <rect x="150" y="132" width="12" height="72" rx="1.5"/>
+    <rect x="176" y="140" width="12" height="64" rx="1.5"/>
+    <rect x="202" y="158" width="12" height="46" rx="1.5"/>
+    <rect x="228" y="176" width="12" height="28" rx="1.5"/>
+  </g>
+
+  <!-- forecast fan -->
+  <path class="fan" d="M252 92 L372 36 L372 112 Z"/>
+
+  <!-- observed S-curve -->
+  <path class="ln" d="M50 190 C96 188 118 178 140 148 C162 118 186 102 214 96 C228 93 240 92 252 92"/>
+
+  <!-- projection -->
+  <path class="pj" d="M252 92 C286 86 320 80 372 72"/>
+
+  <!-- forecast origin -->
+  <path class="cut" d="M252 40 V204"/>
+  <circle class="dot" cx="252" cy="92" r="4.5"/>
+
+  <!-- axes -->
+  <g class="ax">
+    <path d="M44 34 V204 H372"/>
+  </g>
+</svg>

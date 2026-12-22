@@ -1,0 +1,34 @@
+{%- comment -%}
+  Icon row. Scholar and ORCID appear automatically once you fill them in
+  under `author:` in _config.yml.
+{%- endcomment -%}
+
+<nav class="social" aria-label="Profiles">
+
+  <a href="mailto:{{ site.author.email }}" title="{{ site.author.email }}" aria-label="Email">
+    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+  </a>
+
+  {%- if site.author.scholar %}
+  <a href="{{ site.author.scholar }}" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar">
+    <i class="fa-brands fa-google-scholar" aria-hidden="true"></i>
+  </a>
+  {%- endif %}
+
+  {%- if site.author.orcid %}
+  <a href="{{ site.author.orcid }}" target="_blank" rel="noopener" title="ORCID" aria-label="ORCID">
+    <i class="fa-brands fa-orcid" aria-hidden="true"></i>
+  </a>
+  {%- endif %}
+
+  <a href="{{ site.author.github }}" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
+    <i class="fa-brands fa-github" aria-hidden="true"></i>
+  </a>
+
+  <a href="{{ site.author.linkedin }}" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
+    <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+  </a>
+
+  <a class="social-cv" href="{{ site.author.cv | relative_url }}" target="_blank" rel="noopener">CV&nbsp;<span aria-hidden="true">&rarr;</span></a>
+
+</nav>

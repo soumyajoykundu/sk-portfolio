@@ -1,0 +1,27 @@
+{%- comment -%}
+  Renders publications of one status.
+  Usage: {% include publication-list.html status="accepted" %}
+{%- endcomment -%}
+
+{%- assign pubs = site.data.publications | where: "status", include.status -%}
+
+{%- if pubs.size > 0 -%}
+<ol class="pub-list">
+  {%- for pub in pubs %}
+  <li class="pub">
+    <div class="pub-title">{{ pub.title }}</div>
+    <div class="pub-authors">{{ pub.authors | replace: "S. Kundu", "<strong>S. Kundu</strong>" }}</div>
+    <div class="pub-venue">{{ pub.venue }}</div>
+    {%- if pub.note %}<div class="pub-note">{{ pub.note }}</div>{% endif %}
+    {%- if pub.url or pub.pdf or pub.code or pub.slides %}
+    <div class="pub-links">
+      {%- if pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener">Page</a>{% endif %}
+      {%- if pub.pdf %}<a href="{{ pub.pdf }}" target="_blank" rel="noopener">PDF</a>{% endif %}
+      {%- if pub.code %}<a href="{{ pub.code }}" target="_blank" rel="noopener">Code</a>{% endif %}
+      {%- if pub.slides %}<a href="{{ pub.slides }}" target="_blank" rel="noopener">Slides</a>{% endif %}
+    </div>
+    {%- endif %}
+  </li>
+  {%- endfor %}
+</ol>
+{%- endif -%}

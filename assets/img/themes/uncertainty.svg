@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Scatter data inside a widening prediction band">
+  <style>
+    .ax { fill:none; stroke:#1d4e6b; stroke-width:1.2; opacity:.35; }
+    .gl { fill:none; stroke:#1d4e6b; stroke-width:.8; opacity:.14; }
+    .bd { fill:#1d4e6b; opacity:.15; }
+    .be { fill:none; stroke:#1d4e6b; stroke-width:1.2; opacity:.45; stroke-dasharray:5 4; }
+    .ln { fill:none; stroke:#1d4e6b; stroke-width:2.4; stroke-linecap:round; }
+    .pt { fill:#1d4e6b; opacity:.75; }
+    .po { fill:none; stroke:#1d4e6b; stroke-width:2; }
+    @media (prefers-color-scheme: dark) {
+      .ax, .gl, .be, .ln, .po { stroke:#7fb4d4; }
+      .bd, .pt { fill:#7fb4d4; }
+    }
+  </style>
+
+  <!-- gridlines -->
+  <g class="gl">
+    <path d="M44 72 H370"/>
+    <path d="M44 124 H370"/>
+    <path d="M44 176 H370"/>
+  </g>
+
+  <!-- prediction band, widening to the right -->
+  <path class="bd" d="M48 150 L140 118 L232 86 L360 44 L360 92 L232 122 L140 150 L48 174 Z"/>
+  <path class="be" d="M48 150 L140 118 L232 86 L360 44"/>
+  <path class="be" d="M48 174 L140 150 L232 122 L360 92"/>
+
+  <!-- fitted line -->
+  <path class="ln" d="M48 162 L140 134 L232 104 L360 68"/>
+
+  <!-- observations inside the band -->
+  <g class="pt">
+    <circle cx="66"  cy="168" r="3.4"/>
+    <circle cx="94"  cy="155" r="3.4"/>
+    <circle cx="122" cy="148" r="3.4"/>
+    <circle cx="150" cy="128" r="3.4"/>
+    <circle cx="178" cy="130" r="3.4"/>
+    <circle cx="206" cy="112" r="3.4"/>
+    <circle cx="234" cy="108" r="3.4"/>
+    <circle cx="262" cy="96"  r="3.4"/>
+    <circle cx="290" cy="90"  r="3.4"/>
+    <circle cx="318" cy="76"  r="3.4"/>
+  </g>
+
+  <!-- a point outside the band -->
+  <circle class="po" cx="186" cy="94" r="4.6"/>
+
+  <!-- axes -->
+  <g class="ax">
+    <path d="M44 42 V204 H372"/>
+  </g>
+</svg>

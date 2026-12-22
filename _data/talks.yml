@@ -1,0 +1,51 @@
+# Tutorials, invited talks and contributed presentations.
+# Add `url` (tutorial page), `slides`, `poster` or `video` to any entry.
+
+tutorials:
+  - title: "Uncertainty Quantification via Conformal Prediction"
+    venue: "ICVGIP 2026"
+    date: 2026
+    length: "Three-hour tutorial"
+    # Paste the tutorial page and slide links here:
+    url:
+    slides:
+    co_presenters: "Tanujit Chakraborty and Swarnadeep Datta"
+    summary: >-
+      A hands-on introduction to distribution-free uncertainty quantification.
+      I cover the opening motivation, recent advances in the area, and the
+      practical session.
+
+invited:
+  - title: "Probabilistic Modeling"
+    venue: "Seminar on National Mathematics Day, Department of Statistics, Maulana Azad College"
+    date: Dec 2025
+    slides: https://drive.google.com/file/d/1hOC-bQflA1naEdpGHk8ArFzmQyox1aEV/view?usp=sharing
+
+  - title: "Conformal Prediction: A Framework for Reliable Uncertainty Quantification"
+    venue: "The AI Hour, Vizuara AI Labs"
+    date: Dec 2024
+    note: "Selected among the top 6 speakers nationally"
+    slides: https://drive.google.com/file/d/1Rbr3lVp0U2slpx3AAXwPBUit4aANOlmE/view
+    video: https://youtu.be/AVBv0r9WFF0
+
+  - title: "Data-driven Graph Construction: Unlocking Insights through Clustering and Spectral Partitioning"
+    venue: "Data Science Seminar, Chennai Mathematical Institute"
+    date: Sep 2024
+    slides: https://drive.google.com/file/d/1OrNqR5bXMewt99Ga-hEy_HBSrcNUl-iP/view?usp=sharing
+
+  - title: "AI for Everyone: Bridging the Gap between Data and Decision-Making"
+    venue: "Department of Statistics, Maulana Azad College"
+    date: Aug 2024
+    slides: https://drive.google.com/file/d/1e-9U3eS0VTm5ejOgJcZKHPAl77-shdSA/view
+
+contributed:
+  - title: "An Analysis of Consumer Behavior in the Digital Era: Understanding the Shift in Lifestyle and E-Commerce Preferences"
+    venue: "4th International Conference on Mathematical, Engineering and Management Sciences, NIT Meghalaya & NIT Patna"
+    date: Sep 2024
+    kind: "Paper presentation"
+    note: "Later selected for the journal proceedings"
+
+  - title: "Data-driven Graph Construction: Unlocking Insights through Clustering and Spectral Partitioning"
+    venue: "Conference for Statistics and Programming in Clinical Research, Indian Association for Statistics in Clinical Trials (IASCT)"
+    date: Sep 2024
+    kind: "Poster presentation"

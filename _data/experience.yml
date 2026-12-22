@@ -1,0 +1,60 @@
+# Work and research positions, newest first.
+# Set `current: true` to mark a position as ongoing.
+
+- role: PhD Student & Junior Research Fellow
+  org: Indian Institute of Science (IISc)
+  org_url: https://iisc.ac.in/
+  unit: Brain, Computation and Data Science
+  location: Bengaluru, India
+  dates: Aug 2026 – Present
+  current: true
+  advisors: "Prof. Sriram Ganapathy and Prof. S. P. Arun"
+  summary: >-
+    Doctoral research at the intersection of computational neuroscience and
+    machine learning, using data-driven models to study how neural signals
+    encode attention and perception.
+
+- role: Research Assistant
+  org: ForeML Lab, Sorbonne University & Sorbonne Center for AI
+  org_url: https://www.ctanujit.org/foreml-lab.html
+  location: Abu Dhabi, UAE
+  dates: Nov 2025 – Aug 2026
+  advisors: "Dr. Tanujit Chakraborty"
+  summary: >-
+    Developed physics-informed neural network extensions of Bass diffusion
+    models for demand forecasting, allowing innovation and imitation
+    coefficients to vary over time instead of staying fixed. Studied parameter
+    stability and long-horizon behaviour under structural uncertainty.
+
+- role: Junior Data Scientist
+  org: Datakulture, Sedin Technologies
+  org_url: https://datakulture.com/
+  location: Chennai, India
+  dates: Jun 2025 – Jul 2026
+  summary: >-
+    Built multimodal AI and vision–language systems across dashboard
+    translation, medical document understanding and enterprise conversational
+    AI. Also formulated warehouse slotting as a constrained combinatorial
+    optimisation problem.
+
+- role: Research Intern
+  org: Theia Technologies
+  org_url: https://www.theiatech.in/
+  location: Bengaluru, India
+  dates: Jan 2025 – Apr 2025
+  summary: >-
+    Built real-time object tracking pipelines with SAM2 and SAMURAI, handling
+    camera motion and jitter on PTZ-controlled RTSP streams.
+
+- role: Research Associate
+  org: Reserve Bank of India
+  org_url: https://www.rbi.org.in/home.aspx
+  unit: Department of Statistics and Information Management
+  location: Chennai, India
+  dates: May 2024 – Jul 2024
+  advisors: "Dr. Dipika Das"
+  summary: >-
+    Analysed how RBI liquidity management operations affect USD/INR dynamics
+    using VAR, ARDL, ECM and GARCH models. Found classical econometric methods
+    more reliable than RNN and LSTM approaches on small-sample macro-financial
+    data.

@@ -1,6 +1,62 @@
+#-------------------------------------------------------------------------------
+# SITE SETTINGS
+#-------------------------------------------------------------------------------
+
 title: Soumyajoy Kundu
-# description: Research interests in statistical machine learning, computer vision, and multimodal AI with an emerging interest in neuroAI domain.
+tagline: Junior Research Fellow, Indian Institute of Science
+description: >-
+  Soumyajoy Kundu is a PhD student in Brain, Computation and Data Science at the
+  Indian Institute of Science, Bengaluru. His work spans computational
+  neuroscience, statistical machine learning, uncertainty quantification and
+  multimodal AI.
+
+# Change this if you ever move the site to a custom domain.
+url: "https://soumyajoykundu.github.io"
+baseurl: "/sk-portfolio"
+
+#-------------------------------------------------------------------------------
+# AUTHOR
+#-------------------------------------------------------------------------------
+
+author:
+  name: Soumyajoy Kundu
+  position: Junior Research Fellow
+  department: Brain, Computation and Data Science
+  institution: Indian Institute of Science (IISc)
+  location: Bengaluru, India
+  photo: /assets/profile.jpg
+
+  # Primary address first. This is the one shown in the header and footer.
+  email: soumyajoyku1@iisc.ac.in
+  email_alt: sk.cmids25@gmail.com
+
+  cv: /assets/CV_Soumyajoy_Kundu.pdf
+
+  github: https://github.com/soumyajoykundu
+  linkedin: https://www.linkedin.com/in/soumyajoy-kundu-374733289/
+
+  # Fill these in once the profiles exist, then they appear automatically.
+  scholar:
+  orcid:
+
+#-------------------------------------------------------------------------------
+# NAVIGATION
+#-------------------------------------------------------------------------------
+
+nav:
+  - title: Home
+    url: /
+  - title: Research
+    url: /research/
+  - title: Teaching & Talks
+    url: /teaching/
+
+#-------------------------------------------------------------------------------
+# BUILD
+#-------------------------------------------------------------------------------
+
 markdown: kramdown
+permalink: pretty
 
 plugins:
   - jekyll-feed
@@ -9,3 +65,4 @@ exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+  - vendor

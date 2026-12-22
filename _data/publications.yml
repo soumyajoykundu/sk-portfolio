@@ -1,0 +1,31 @@
+# Publications, grouped by status.
+#
+# `status` must be one of: accepted, review, preparation
+# `me` is matched against the author string to bold your own name.
+# Add `url`, `pdf`, `code` or `slides` to any entry and the link appears.
+
+- status: accepted
+  title: "Eavesdropper: Evidence Grounded Explanations of Optimization Trajectories for Network Decision Making"
+  authors: "A. Khandelwal, S. Kundu, F. Nazli K. R., and A. Karthik R."
+  venue: "6th International Workshop on Recent Trends of Internet of Softwarized Things (IoST-6G&B), COMSNETS 2027"
+  year: 2027
+  note: "Oral presentation"
+
+- status: accepted
+  title: "GeoMVP: Geometry-Guided Model-Based View Planning for 3D Surface Coverage"
+  authors: "A. Chakraborty, S. Kundu, and A. Khandelwal"
+  venue: "IRIS 2027"
+  year: 2027
+  note: "Poster presentation. Under proceedings consideration in Lecture Notes in Electrical Engineering (LNEE), Springer"
+
+- status: review
+  title: "Task-Aware Resource Allocation for Semantic 6G-Enabled V2X Communication Networks"
+  authors: "S. Kundu, S. Sanyal, D. Basu, P. Chatterjee, and U. Ghosh"
+  venue: "National Conference on Communications (NCC 2027)"
+  year: 2027
+
+- status: preparation
+  title: "Time-Varying Innovation and Imitation Effects in Bass Diffusion Models: A Physics-Informed Neural Network Framework"
+  authors: "S. Kundu, T. Chakraborty, and M. Panja"
+  venue: "Manuscript in preparation"
+  year: 2026

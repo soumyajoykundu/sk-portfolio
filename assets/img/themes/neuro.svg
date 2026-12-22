@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Neural traces resolving into a graph">
+  <style>
+    .s  { fill:none; stroke:#1d4e6b; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+    .sf { fill:none; stroke:#1d4e6b; stroke-width:1.2; opacity:.32; }
+    .d  { fill:#1d4e6b; }
+    .dh { fill:#1d4e6b; opacity:.16; }
+    @media (prefers-color-scheme: dark) {
+      .s, .sf { stroke:#7fb4d4; }
+      .d, .dh { fill:#7fb4d4; }
+    }
+  </style>
+
+  <!-- EEG traces -->
+  <g class="s" opacity=".85">
+    <path d="M26 58 C40 38 50 76 62 58 S86 32 100 58 S124 80 138 58 S160 44 174 58"/>
+    <path d="M26 100 C38 88 48 112 60 96 S84 72 98 100 S120 118 134 96 S158 86 174 100"/>
+    <path d="M26 142 C42 128 50 160 64 142 S88 116 102 142 S126 162 140 140 S160 132 174 142"/>
+    <path d="M26 184 C38 172 50 198 62 182 S86 162 100 184 S122 200 136 182 S160 176 174 184"/>
+  </g>
+
+  <!-- connectors from traces into the graph -->
+  <g class="sf">
+    <path d="M176 58 C206 58 212 76 246 76"/>
+    <path d="M176 100 C206 100 214 92 246 76"/>
+    <path d="M176 142 C208 142 216 150 250 152"/>
+    <path d="M176 184 C208 184 218 166 250 152"/>
+  </g>
+
+  <!-- graph edges -->
+  <g class="sf" style="opacity:.55">
+    <path d="M250 76 L310 50"/>
+    <path d="M250 76 L326 104"/>
+    <path d="M310 50 L326 104"/>
+    <path d="M326 104 L252 152"/>
+    <path d="M326 104 L318 170"/>
+    <path d="M252 152 L318 170"/>
+    <path d="M252 152 L268 200"/>
+    <path d="M318 170 L268 200"/>
+  </g>
+
+  <!-- graph nodes -->
+  <g>
+    <circle class="dh" cx="250" cy="76"  r="13"/>
+    <circle class="dh" cx="326" cy="104" r="15"/>
+    <circle class="dh" cx="252" cy="152" r="13"/>
+    <circle class="d"  cx="250" cy="76"  r="5.5"/>
+    <circle class="d"  cx="310" cy="50"  r="4"/>
+    <circle class="d"  cx="326" cy="104" r="6.5"/>
+    <circle class="d"  cx="252" cy="152" r="5.5"/>
+    <circle class="d"  cx="318" cy="170" r="4"/>
+    <circle class="d"  cx="268" cy="200" r="3.5"/>
+  </g>
+</svg>
