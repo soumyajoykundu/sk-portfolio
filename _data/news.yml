@@ -1,34 +1,39 @@
-# Newest first. The home page shows the first five; /research/ shows all.
-# `date` is free text — whatever you want printed in the bracket.
-# Check the months on the top four: I used December 2026 as a placeholder.
-
-- date: Dec 2026
-  text: >-
-    Joined the organizing committee of the 6th International Workshop on Recent
-    Trends of Internet of Softwarized Things (IoST-6G&B) at
-    <strong>COMSNETS 2027</strong>.
-
-- date: Dec 2026
-  text: >-
-    <strong>GeoMVP</strong> accepted at <strong>IRIS 2027</strong> for poster
-    presentation, with proceedings under consideration in Springer LNEE.
-
-- date: Dec 2026
-  text: >-
-    <strong>Eavesdropper</strong> accepted for <strong>oral presentation</strong>
-    at the IoST-6G&B workshop, COMSNETS 2027.
+# Newest first. The home page shows the first six; /research/ shows all.
+# Inline HTML works in `text:`, so links and <strong> are fine.
 
 - date: Dec 2026
   text: >-
     Co-presenting a three-hour tutorial on uncertainty quantification via
-    conformal prediction at <strong>ICVGIP 2026</strong>, with Tanujit
-    Chakraborty and Swarnadeep Datta.
+    conformal prediction at
+    <a href="https://icvgip.in/2026" target="_blank" rel="noopener"><strong>ICVGIP 2026</strong></a>,
+    with Tanujit Chakraborty and Swarnadeep Datta.
+    <a href="https://soumyajoykundu.github.io/ICVGIP2026-CP-Tutorial-Page/" target="_blank" rel="noopener">Tutorial page</a>.
+
+- date: Dec 2026
+  text: >-
+    <strong>GeoMVP</strong> accepted at
+    <a href="https://iris.shaastra.org/" target="_blank" rel="noopener"><strong>IRIS 2027</strong></a>,
+    IIT Madras, for poster presentation, with proceedings under consideration in
+    Springer LNEE.
+
+- date: Nov 2026
+  text: >-
+    <strong>Eavesdropper</strong> accepted for <strong>oral presentation</strong>
+    at the IoST-6G&B workshop,
+    <a href="https://www.comsnets.org" target="_blank" rel="noopener">COMSNETS 2027</a>.
+
+- date: Oct 2026
+  text: >-
+    Joined the organizing committee of the 6th International Workshop on Recent
+    Trends of Internet of Softwarized Things (IoST-6G&B) at
+    <a href="https://www.comsnets.org" target="_blank" rel="noopener"><strong>COMSNETS 2027</strong></a>.
 
 - date: Aug 2026
   text: >-
-    Joined the <strong>Indian Institute of Science, Bengaluru</strong> as a PhD
-    student in Brain, Computation and Data Science, advised by Prof. Sriram
-    Ganapathy and Prof. S. P. Arun.
+    Joined the
+    <a href="https://iisc.ac.in/" target="_blank" rel="noopener"><strong>Indian Institute of Science, Bengaluru</strong></a>
+    as a PhD student in Brain, Computation and Data Science, advised by
+    Prof. Sriram Ganapathy and Prof. S. P. Arun.
 
 - date: Feb 2026
   text: >-
@@ -37,21 +42,25 @@
 
 - date: Jan 2026
   text: >-
-    Joined <strong>IIT Roorkee</strong> as Teaching Associate for Agentic Systems
-    and Design.
+    Joined
+    <a href="https://www.masaischool.com/program/iit-roorkee/agentic-systems-design" target="_blank" rel="noopener"><strong>IIT Roorkee</strong></a>
+    as Teaching Associate for Agentic Systems and Design.
 
 - date: Dec 2025
   text: >-
     Co-authored an article on
     <a href="https://datakulture.com/blog/ozempic-vs-mounjaro/" target="_blank" rel="noopener">GLP-1
-    receptor agonists and weight loss</a> at Datakulture, Sedin Technologies.
+    receptor agonists and weight loss</a> at
+    <a href="https://datakulture.com/" target="_blank" rel="noopener">Datakulture</a>,
+    Sedin Technologies.
 
 - date: Oct 2025
   text: >-
     Recognised as <strong>Rising Star of the Quarter (Q3 2025)</strong> at
-    Datakulture, Sedin Technologies.
+    <a href="https://datakulture.com/" target="_blank" rel="noopener">Datakulture</a>,
+    Sedin Technologies.
 
 - date: Mar 2025
   text: >-
     Secured All India Rank 3 in <strong>GATE Statistics</strong> and All India
-    Rank 129 in <strong>GATE Data Science & AI</strong>.
+    Rank 129 in <strong>GATE Data Science &amp; AI</strong>.

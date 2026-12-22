@@ -5,11 +5,14 @@ subtitle: Publications, projects and the questions behind them.
 permalink: /research/
 ---
 
+{%- assign n = 0 -%}
+
 <!-- ================================================================
-     THEMES
+     INTERESTS
      ================================================================ -->
-<section class="section" id="interests">
-  <h2>Interests</h2>
+{%- assign n = n | plus: 1 -%}
+<section class="sec" id="interests">
+  {% include section-head.html n=n label="Interests" title="Interests" %}
 
   {%- for theme in site.data.research %}
   <div class="theme-row" id="{{ theme.id }}">
@@ -23,7 +26,7 @@ permalink: /research/
     <div class="theme-row-body">
       <h3>{{ theme.title }}</h3>
       <p>{{ theme.summary }}</p>
-      {%- if theme.detail %}<p>{{ theme.detail }}</p>{% endif %}
+      {%- if theme.detail %}<p class="muted">{{ theme.detail }}</p>{% endif %}
     </div>
   </div>
   {%- endfor %}
@@ -33,10 +36,11 @@ permalink: /research/
 <!-- ================================================================
      PUBLICATIONS
      ================================================================ -->
-<section class="section" id="publications">
-  <h2>Publications</h2>
+{%- assign n = n | plus: 1 -%}
+<section class="sec" id="publications">
+  {% include section-head.html n=n label="Publications" title="Publications" %}
 
-  <p class="lede">
+  <p class="note">
     A Google Scholar profile is on the way. Until then, this list is the
     complete and current one.
   </p>
@@ -71,13 +75,18 @@ permalink: /research/
 <!-- ================================================================
      PROJECTS
      ================================================================ -->
-<section class="section" id="projects">
-  <h2>Projects</h2>
+{%- assign n = n | plus: 1 -%}
+<section class="sec" id="projects">
+  {% include section-head.html n=n label="Projects" title="Selected Projects" %}
 
-  {%- for group in site.data.projects %}
-  <h3 class="subhead">{{ group.group }}</h3>
+  <p class="note">
+    Five that I keep coming back to. The
+    <a href="{{ site.author.cv | relative_url }}" target="_blank" rel="noopener">CV</a>
+    has the rest.
+  </p>
+
   <div class="project-list">
-    {%- for p in group.items %}
+    {%- for p in site.data.projects %}
     <article class="project{% if p.image %} has-art{% endif %}">
       {%- if p.image %}
       <div class="project-art">
@@ -85,15 +94,23 @@ permalink: /research/
       </div>
       {%- endif %}
       <div class="project-body">
-        <h4>{{ p.title }}</h4>
+        <h3 class="project-title">{{ p.title }}</h3>
+
         <div class="project-meta">
-          {%- if p.dates %}<span>{{ p.dates }}</span>{% endif %}
-          {%- if p.org %}<span>{{ p.org }}</span>{% endif %}
+          {%- for t in p.tags %}<span class="tag">{{ t }}</span>{% endfor %}
+          <span class="project-where">
+            {{ p.dates }}
+            {%- if p.org %} &middot;
+            {%- if p.org_url %} <a href="{{ p.org_url }}" target="_blank" rel="noopener">{{ p.org }}</a>
+            {%- else %} {{ p.org }}{% endif %}{% endif %}
+          </span>
         </div>
+
         <p>{{ p.summary }}</p>
+        {%- if p.detail %}<p class="detail">{{ p.detail }}</p>{% endif %}
         {%- if p.advisor %}<div class="project-advisor">Supervised by {{ p.advisor }}</div>{% endif %}
         {%- if p.code or p.url %}
-        <div class="pub-links">
+        <div class="links">
           {%- if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">Page</a>{% endif %}
           {%- if p.code %}<a href="{{ p.code }}" target="_blank" rel="noopener">Code</a>{% endif %}
         </div>
@@ -102,16 +119,17 @@ permalink: /research/
     </article>
     {%- endfor %}
   </div>
-  {%- endfor %}
 </section>
 
 
 <!-- ================================================================
      NEWS ARCHIVE
      ================================================================ -->
-<section class="section" id="news">
-  <h2>News</h2>
-  <ul class="news-list">
+{%- assign n = n | plus: 1 -%}
+<section class="sec" id="news">
+  {% include section-head.html n=n label="News" title="News" %}
+
+  <ul class="ledger">
     {%- for item in site.data.news %}
     <li class="news-item">
       <span class="news-date">{{ item.date }}</span>

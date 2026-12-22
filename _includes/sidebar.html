@@ -8,7 +8,11 @@
 
     <h2 class="profile-name">{{ site.author.name }}</h2>
     <p class="profile-title">{{ site.author.position }}</p>
-    <p class="profile-org">{{ site.author.department }}<br>{{ site.author.institution }}, {{ site.author.location }}</p>
+    <p class="profile-org">
+      {{ site.author.department }}<br>
+      <a href="https://iisc.ac.in/" target="_blank" rel="noopener">{{ site.author.institution }}</a><br>
+      {{ site.author.location }}
+    </p>
 
     <div class="profile-links">
       <a href="mailto:{{ site.author.email }}">

@@ -35,7 +35,9 @@ author:
   github: https://github.com/soumyajoykundu
   linkedin: https://www.linkedin.com/in/soumyajoy-kundu-374733289/
 
-  # Fill these in once the profiles exist, then they appear automatically.
+  # Paste the URLs here once the profiles exist. Each link stays hidden in the
+  # sidebar and footer until its line has a value, so nothing breaks meanwhile.
+  # e.g. scholar: https://scholar.google.com/citations?user=XXXXXXXX
   scholar:
   orcid:
 

@@ -1,4 +1,4 @@
-# `rank` is printed on the right. Leave it out for awards without one.
+# `rank` is printed on the right. `org_url` links the institution.
 
 - year: 2025
   title: CSIR-NET (JRF), Mathematical Sciences
@@ -9,29 +9,35 @@
 - year: 2025
   title: GATE Statistics (ST)
   org: IIT Roorkee
+  org_url: https://www.iitr.ac.in/
   rank: AIR 3
 
 - year: 2025
   title: GATE Data Science and Artificial Intelligence (DA)
   org: IIT Roorkee
+  org_url: https://www.iitr.ac.in/
   rank: AIR 129
 
 - year: 2025
   title: Rising Star of the Quarter (Q3)
   org: Datakulture, Sedin Technologies
+  org_url: https://datakulture.com/
 
 - year: 2025
   title: Third place, Winter School on Deep Learning assessment
   org: Indian Statistical Institute
+  org_url: https://www.isical.ac.in/
 
 - year: 2024
   title: IIT JAM – Mathematical Statistics
   org: IIT Madras
+  org_url: https://www.iitm.ac.in/
   rank: AIR 11
 
 - year: 2024
   title: ISI M.Stat. Admission Test
   org: Indian Statistical Institute
+  org_url: https://www.isical.ac.in/
   rank: AIR 27
 
 - year: 2024
@@ -42,15 +48,18 @@
 - year: 2024
   title: Gold Medal (top 1%), Python for Data Science
   org: NPTEL, IIT Madras
+  org_url: https://nptel.ac.in/
 
 - year: 2023
   title: IIT JAM – Mathematical Statistics
   org: IIT Madras
+  org_url: https://www.iitm.ac.in/
   rank: AIR 100
 
 - year: 2023
   title: ISI M.Stat. Admission Test
   org: Indian Statistical Institute
+  org_url: https://www.isical.ac.in/
   rank: AIR 33
 
 - year: 2023
@@ -66,7 +75,9 @@
 - year: 2023
   title: University Topper in Statistics
   org: University of Calcutta
+  org_url: https://www.caluniv.ac.in/
 
 - year: 2023
   title: Outstanding Achievement Award
   org: Maulana Azad College, IQAC
+  org_url: https://maulanaazadcollegekolkata.ac.in/

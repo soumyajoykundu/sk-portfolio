@@ -4,4 +4,10 @@
     Things (IoST-6G&B)
   venue: COMSNETS 2027
   year: 2027
-  url:
+  url: https://www.comsnets.org
+
+- role: Reviewer
+  event: ACM IKDD Conference on Data Science (CODS)
+  venue: ACM India
+  year: 2026
+  url: https://ikdd.acm.org/cods-2026/

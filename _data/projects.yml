@@ -1,129 +1,71 @@
-# Projects grouped into sections. Add `code`, `url` or `image` to any entry.
-# `image` renders a thumbnail — drop a figure into assets/img/projects/ and
-# point at it, e.g. image: /assets/img/projects/sonicshield.png
+# Five projects, chosen for range rather than completeness: neuro/speech,
+# multimodal, multi-agent, audio and econometrics. The CV carries the full list.
+#
+# Add `image: /assets/img/projects/whatever.png` to any entry for a thumbnail,
+# or `code:` / `url:` for links.
 
-- group: Industry & Applied Research
-  items:
-    - title: "Viztran: Vision–Language Pipeline for Dashboard Translation"
-      org: Datakulture, Sedin Technologies
-      dates: 2025 – 2026
-      summary: >-
-        A GPT-4o-driven pipeline that reads Tableau dashboards, identifies chart
-        components and maps visual elements onto equivalent Power BI
-        representations.
+- title: Auditory Attention Decoding from EEG
+  org: Indian Institute of Science
+  org_url: https://iisc.ac.in/
+  dates: 2026
+  tags: [Neuro, Signal Processing]
+  summary: >-
+    Decoding which of several competing speakers a listener is attending to,
+    from their EEG alone. I built the signal-processing and decoding pipeline
+    end to end and wrote it up as a course project in digital signal processing.
+  detail: >-
+    The cocktail-party problem turned inside out: instead of separating the
+    sources, infer from the brain which source the listener has already
+    selected. It is the clearest example I have of a statistical modelling
+    choice becoming a claim about attention.
 
-    - title: "InvoVision: Medical Invoice Understanding"
-      org: Datakulture, Sedin Technologies
-      dates: 2025
-      summary: >-
-        OCR combined with vision–language models (LLaVA, Qwen-VL) to extract
-        structured fields from clinical invoices under heavy layout variation
-        and noisy scans.
+- title: "Viztran: Vision–Language Pipeline for Dashboard Translation"
+  org: Datakulture, Sedin Technologies
+  org_url: https://datakulture.com/
+  dates: 2025 – 2026
+  tags: [Multimodal, Vision–Language]
+  summary: >-
+    A GPT-4o-driven pipeline that reads a Tableau dashboard as an image,
+    identifies its chart components, and maps them onto equivalent Power BI
+    representations.
+  detail: >-
+    The hard part was not recognition but grounding: a bar chart in a
+    screenshot has to become a specific chart object with specific encodings,
+    and a plausible-looking guess is worse than no answer.
 
-    - title: "OmniTale: Multimodal Reasoning Pipeline"
-      org: Datakulture, Sedin Technologies
-      dates: 2025 – 2026
-      summary: >-
-        Integrated vision, audio and language models into a single pipeline
-        producing context-aware, structured decision-support output.
+- title: "KovaiDelivery: Multi-Agent Autonomous Drone Logistics"
+  dates: 2026
+  tags: [Multi-Agent Systems, Optimisation]
+  code: https://github.com/soumyajoykundu
+  summary: >-
+    Coordination of 100+ drones framed as a constrained optimisation problem
+    under dynamic weather and battery limits, with typed inter-agent
+    communication and safety-aware allocation policies.
 
-    - title: "Warehouse Slotting Optimisation"
-      org: Datakulture, Sedin Technologies
-      dates: 2026
-      summary: >-
-        Formulated inventory placement as a discrete optimisation problem with
-        constraint modelling for cost-efficient allocation under capacity and
-        operational limits.
+- title: "SonicShield: DeepFake Speech Detection"
+  org: Chennai Mathematical Institute
+  org_url: https://www.cmi.ac.in/
+  dates: 2025
+  tags: [Audio, Anomaly Detection]
+  code: https://github.com/soumyajoykundu
+  advisor: "Prof. Raghav Kulkarni, CMI"
+  summary: >-
+    Anomaly detection on speech using STFT and Mel-spectrogram features with
+    Transformer classifiers, built to stay robust under heavy class imbalance
+    and noisy real-world audio.
 
-- group: Research Projects
-  items:
-    - title: "Impact of RBI Liquidity Management on USD/INR Exchange Rates"
-      org: Reserve Bank of India
-      dates: 2024
-      advisor: "Dr. Dipika Das, Director, Department of Statistics and Information Management, RBI"
-      summary: >-
-        Modelled the relationship between RBI liquidity instruments and the
-        USD/INR rate with ARDL, ARDL–GARCH and bounds testing for cointegration
-        on monthly data from 2011 to 2024, then benchmarked the econometric
-        models against LSTM architectures.
-
-    - title: "Data-driven Graph Construction: Clustering and Spectral Partitioning"
-      org: Chennai Mathematical Institute
-      dates: 2024
-      advisor: "Prof. Priyavrat Deshpande, CMI"
-      summary: >-
-        Built similarity graphs from structured data and analysed graph
-        Laplacian properties under non-convex geometry. Spectral partitioning
-        with Fiedler vectors and k-means gave more stable partitions than
-        classical distance-based clustering.
-
-    - title: "A Statistical Analysis of the Paradigm Shift in Consumer Behavior in the Digital Era"
-      org: University of Calcutta
-      dates: 2023
-      advisor: "Prof. Anup Kumar Giri, Maulana Azad College"
-      summary: >-
-        Designed a 522-respondent survey on digital lifestyle preferences across
-        e-commerce, food delivery and mobility, then used logistic regression and
-        chi-square tests to quantify which behavioural predictors mattered.
-
-- group: Independent & Course Projects
-  items:
-    - title: "KovaiDelivery: Multi-Agent Autonomous Drone Logistics"
-      dates: 2026
-      code: https://github.com/soumyajoykundu
-      summary: >-
-        Coordination of 100+ drones framed as a constrained optimisation problem
-        under dynamic weather and battery limits, with typed inter-agent
-        communication and safety-aware allocation policies.
-
-    - title: "GeomVLM: Lightweight Vision–Language Model"
-      dates: 2025
-      summary: >-
-        A compact architecture pairing a CNN visual encoder with a Transformer
-        text encoder, trained with CLIP-style contrastive objectives to learn a
-        shared embedding space for structured image–text alignment.
-
-    - title: "SonicShield: DeepFake Speech Detection"
-      org: Chennai Mathematical Institute
-      dates: 2025
-      code: https://github.com/soumyajoykundu
-      advisor: "Prof. Raghav Kulkarni, CMI"
-      summary: >-
-        Anomaly detection on speech using STFT and Mel-spectrogram features with
-        Transformer classifiers, built to stay robust under class imbalance and
-        noisy real-world audio.
-
-    - title: "Multi-View 3D Reconstruction via Bundle Adjustment"
-      org: Chennai Mathematical Institute
-      dates: 2025
-      advisor: "Prof. Kavita Sutar Deshpande, CMI"
-      summary: >-
-        A full Structure-from-Motion pipeline — feature extraction, pose
-        estimation, triangulation — closed with Levenberg–Marquardt bundle
-        adjustment to jointly refine camera parameters and 3D structure.
-
-    - title: "Optimizing Acrobot Dynamics via Deep Reinforcement Learning"
-      org: Chennai Mathematical Institute
-      dates: 2024
-      advisor: "Prof. Pranabendu Misra, CMI"
-      summary: >-
-        Modelled Acrobot control as a Markov Decision Process and trained a Deep
-        Q-Network, tuning learning rate, discount factor and epsilon decay for
-        stable reward convergence.
-
-    - title: "Semantic Representation and Abstract Generation for COVID-19 Research Articles"
-      org: Chennai Mathematical Institute
-      dates: 2024
-      advisor: "Prof. Ramaseshan Ramachandran, CMI"
-      summary: >-
-        Trained a Skip-gram model on 56,000+ COVID-19 articles for
-        domain-specific word representations, then built an LSTM sequence model
-        for contextual summarisation and abstract generation in PyTorch.
-
-    - title: "Customer Personality Analysis and Interactive Visualization"
-      org: Chennai Mathematical Institute
-      dates: 2023
-      advisor: "Prof. Sourish Das, CMI"
-      summary: >-
-        Behavioural segmentation to surface latent consumer clusters, delivered
-        as an RShiny dashboard for live exploration of the patterns.
+- title: Impact of RBI Liquidity Management on USD/INR Exchange Rates
+  org: Reserve Bank of India
+  org_url: https://www.rbi.org.in/
+  dates: 2024
+  tags: [Econometrics, Time Series]
+  advisor: "Dr. Dipika Das, Director, Department of Statistics and Information Management, RBI"
+  summary: >-
+    Modelled the relationship between RBI liquidity instruments and the USD/INR
+    rate with ARDL, ARDL–GARCH and bounds testing for cointegration on monthly
+    data from 2011 to 2024, then benchmarked the econometric models against
+    LSTM architectures.
+  detail: >-
+    The econometric models won on small samples. That result has stayed with
+    me: it is the cleanest case I have seen of model capacity being the wrong
+    thing to optimise.

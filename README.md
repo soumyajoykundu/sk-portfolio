@@ -20,7 +20,7 @@ _data/                 All site content
   research.yml         The four research themes and which drawing each uses
   experience.yml       Positions held
   education.yml        Degrees
-  projects.yml         Projects, grouped
+  projects.yml         Five selected projects (flat list, `tags:` per entry)
   talks.yml            tutorials / invited / contributed
   teaching.yml         Courses taught
   awards.yml           Awards and ranks
@@ -34,6 +34,7 @@ _includes/
   header.html          Masthead, nav, light/dark toggle
   sidebar.html         The sticky profile card
   footer.html
+  section-head.html    The numbered §N · LABEL heading
   publication-list.html
   theme-art.html       Picks a research drawing by name
   art/*.svg            The four drawings, inline so they follow the theme
@@ -43,6 +44,18 @@ index.html             Home
 research.html          Research, publications, projects, full news archive
 teaching.html          Tutorials, teaching, talks, awards, skills
 ```
+
+## Typography and section numbers
+
+Three faces do three jobs: Instrument Serif for display headings, IBM Plex Sans
+for reading, IBM Plex Mono for anything numeric or labelled (dates, ranks,
+section numbers, link buttons).
+
+Sections are numbered with a running Liquid counter rather than hard-coded
+numbers, so turning the Highlights section on or off never leaves a gap in the
+sequence. Add a section with
+`{% include section-head.html n=n label="Awards" title="Awards" %}` after
+bumping `n`.
 
 ## Light and dark
 

@@ -2,44 +2,58 @@
 layout: default
 ---
 
+{%- comment -%}
+  Sections are numbered with a running counter, so turning the Highlights
+  section on or off never leaves a gap in the sequence.
+{%- endcomment -%}
+{%- assign n = 0 -%}
+
+
 <!-- ================================================================
      ABOUT
      ================================================================ -->
-<section class="section" id="about">
-  <h2>About</h2>
+{%- assign n = n | plus: 1 -%}
+<section class="sec" id="about">
+  {% include section-head.html n=n label="About" title="About" %}
 
-  <p>
-    I am a PhD student at the <a href="https://iisc.ac.in/" target="_blank" rel="noopener">Indian Institute of Science</a>,
-    Bengaluru, working in Brain, Computation and Data Science with
-    <strong>Prof. Sriram Ganapathy</strong> and <strong>Prof. S. P. Arun</strong>.
-  </p>
+  <div class="prose">
+    <p>
+      I am a PhD student at the
+      <a href="https://iisc.ac.in/" target="_blank" rel="noopener">Indian Institute of Science</a>,
+      Bengaluru, working in Brain, Computation and Data Science with
+      <strong>Prof. Sriram Ganapathy</strong> and <strong>Prof. S. P. Arun</strong>.
+    </p>
 
-  <p>
-    Before IISc I read Data Science at the
-    <a href="https://www.cmi.ac.in/" target="_blank" rel="noopener">Chennai Mathematical Institute</a>
-    and Statistics at the University of Calcutta. Along the way I built multimodal
-    AI systems at Datakulture, worked on demand forecasting at ForeML Lab with
-    Dr. Tanujit Chakraborty, and spent a summer at the Reserve Bank of India
-    doing exchange-rate econometrics.
-  </p>
+    <p>
+      Before IISc I read Data Science at the
+      <a href="https://www.cmi.ac.in/" target="_blank" rel="noopener">Chennai Mathematical Institute</a>
+      and Statistics at the
+      <a href="https://www.caluniv.ac.in/" target="_blank" rel="noopener">University of Calcutta</a>.
+      Along the way I built multimodal AI systems at
+      <a href="https://datakulture.com/" target="_blank" rel="noopener">Datakulture</a>,
+      worked on demand forecasting at
+      <a href="https://www.ctanujit.org/foreml-lab.html" target="_blank" rel="noopener">ForeML Lab</a>
+      with Dr. Tanujit Chakraborty, and spent a summer at the
+      <a href="https://www.rbi.org.in/" target="_blank" rel="noopener">Reserve Bank of India</a>
+      doing exchange-rate econometrics.
+    </p>
 
-  <p>
-    Most of what I work on comes back to a single question: how far can you trust
-    what a model tells you? Sometimes that looks like conformal prediction,
-    sometimes like putting physics into a neural network, and at IISc it looks
-    like trying to read attention out of a neural signal.
-  </p>
+    <p>
+      Most of what I work on comes back to a single question: how far can you
+      trust what a model tells you? Sometimes that looks like conformal
+      prediction, sometimes like putting physics into a neural network, and at
+      IISc it looks like trying to read attention out of a neural signal.
+    </p>
+  </div>
 </section>
 
 
 <!-- ================================================================
-     RESEARCH THEMES
+     RESEARCH
      ================================================================ -->
-<section class="section" id="research">
-  <div class="section-head">
-    <h2>Research</h2>
-    <a class="section-more" href="{{ '/research/' | relative_url }}">Publications and projects &rarr;</a>
-  </div>
+{%- assign n = n | plus: 1 -%}
+<section class="sec" id="research">
+  {% include section-head.html n=n label="Research" title="Research" more_url="/research/" more_text="Publications and projects" %}
 
   <div class="research-grid">
     {%- for theme in site.data.research %}
@@ -62,15 +76,13 @@ layout: default
 
 
 <!-- ================================================================
-     LATEST NEWS
+     NEWS
      ================================================================ -->
-<section class="section" id="news">
-  <div class="section-head">
-    <h2>Latest News</h2>
-    <a class="section-more" href="{{ '/research/' | relative_url }}#news">All news &rarr;</a>
-  </div>
+{%- assign n = n | plus: 1 -%}
+<section class="sec" id="news">
+  {% include section-head.html n=n label="News" title="Latest News" more_url="/research/#news" more_text="All news" %}
 
-  <ul class="news-list">
+  <ul class="ledger">
     {%- for item in site.data.news limit: 6 %}
     <li class="news-item">
       <span class="news-date">{{ item.date }}</span>
@@ -85,8 +97,10 @@ layout: default
      HIGHLIGHTS  (renders only once _data/highlights.yml has entries)
      ================================================================ -->
 {%- if site.data.highlights and site.data.highlights.size > 0 %}
-<section class="section" id="highlights">
-  <h2>Highlights</h2>
+{%- assign n = n | plus: 1 -%}
+<section class="sec" id="highlights">
+  {% include section-head.html n=n label="Photos" title="Highlights" %}
+
   <div class="highlight-strip">
     {%- for shot in site.data.highlights %}
     <figure class="highlight">
@@ -102,23 +116,24 @@ layout: default
 <!-- ================================================================
      POSITIONS
      ================================================================ -->
-<section class="section" id="positions">
-  <h2>Positions</h2>
+{%- assign n = n | plus: 1 -%}
+<section class="sec" id="positions">
+  {% include section-head.html n=n label="Experience" title="Positions" %}
 
-  <ol class="timeline">
+  <ol class="ledger">
     {%- for job in site.data.experience %}
-    <li class="timeline-item">
-      <div class="timeline-head">
-        <h3 class="timeline-role">{{ job.role }}</h3>
-        <span class="timeline-dates">{{ job.dates }}</span>
+    <li class="entry">
+      <div class="entry__head">
+        <h3 class="entry__title">{{ job.role }}</h3>
+        <span class="entry__dates">{{ job.dates }}</span>
       </div>
-      <div class="timeline-org">
+      <div class="entry__org">
         {%- if job.org_url %}<a href="{{ job.org_url }}" target="_blank" rel="noopener">{{ job.org }}</a>
         {%- else %}{{ job.org }}{% endif %}
-        {%- if job.unit %}<span class="timeline-unit">{{ job.unit }}</span>{% endif %}
-        {%- if job.location %}<span class="timeline-unit">{{ job.location }}</span>{% endif %}
+        {%- if job.unit %}<span class="sep"></span>{% if job.unit_url %}<a href="{{ job.unit_url }}" target="_blank" rel="noopener">{{ job.unit }}</a>{% else %}{{ job.unit }}{% endif %}{% endif %}
+        {%- if job.location %}<span class="sep"></span>{{ job.location }}{% endif %}
       </div>
-      {%- if job.advisors %}<div class="timeline-advisor">with {{ job.advisors }}</div>{% endif %}
+      {%- if job.advisors %}<div class="entry__advisor">with {{ job.advisors }}</div>{% endif %}
       <p>{{ job.summary }}</p>
     </li>
     {%- endfor %}
@@ -127,25 +142,26 @@ layout: default
 
 
 <!-- ================================================================
-     EDUCATION & SERVICE
+     EDUCATION
      ================================================================ -->
-<section class="section" id="education">
-  <h2>Education</h2>
+{%- assign n = n | plus: 1 -%}
+<section class="sec" id="education">
+  {% include section-head.html n=n label="Education" title="Education" %}
 
-  <ol class="timeline">
+  <ol class="ledger">
     {%- for ed in site.data.education %}
-    <li class="timeline-item">
-      <div class="timeline-head">
-        <h3 class="timeline-role">{{ ed.degree }}</h3>
-        <span class="timeline-dates">{{ ed.dates }}</span>
+    <li class="entry">
+      <div class="entry__head">
+        <h3 class="entry__title">{{ ed.degree }}</h3>
+        <span class="entry__dates">{{ ed.dates }}</span>
       </div>
-      <div class="timeline-org">
+      <div class="entry__org">
         {%- if ed.org_url %}<a href="{{ ed.org_url }}" target="_blank" rel="noopener">{{ ed.org }}</a>
         {%- else %}{{ ed.org }}{% endif %}
-        {%- if ed.location %}<span class="timeline-unit">{{ ed.location }}</span>{% endif %}
+        {%- if ed.location %}<span class="sep"></span>{{ ed.location }}{% endif %}
       </div>
       {%- if ed.notes %}
-      <ul class="plain-list">
+      <ul class="entry__notes">
         {%- for note in ed.notes %}<li>{{ note }}</li>{% endfor %}
       </ul>
       {%- endif %}
@@ -154,21 +170,26 @@ layout: default
   </ol>
 </section>
 
-{%- if site.data.service and site.data.service.size > 0 %}
-<section class="section" id="service">
-  <h2>Service</h2>
 
-  <ol class="timeline">
+<!-- ================================================================
+     SERVICE
+     ================================================================ -->
+{%- if site.data.service and site.data.service.size > 0 %}
+{%- assign n = n | plus: 1 -%}
+<section class="sec" id="service">
+  {% include section-head.html n=n label="Service" title="Service" %}
+
+  <ol class="ledger">
     {%- for s in site.data.service %}
-    <li class="timeline-item">
-      <div class="timeline-head">
-        <h3 class="timeline-role">{{ s.role }}</h3>
-        <span class="timeline-dates">{{ s.year }}</span>
+    <li class="entry">
+      <div class="entry__head">
+        <h3 class="entry__title">{{ s.role }}</h3>
+        <span class="entry__dates">{{ s.year }}</span>
       </div>
-      <div class="timeline-org">
+      <div class="entry__org">
         {%- if s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.event }}</a>
         {%- else %}{{ s.event }}{% endif %}
-        {%- if s.venue %}<span class="timeline-unit">{{ s.venue }}</span>{% endif %}
+        {%- if s.venue %}<span class="sep"></span>{{ s.venue }}{% endif %}
       </div>
     </li>
     {%- endfor %}

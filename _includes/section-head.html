@@ -1,0 +1,14 @@
+{%- comment -%}
+  A numbered section heading: the mono label (§3 · RESEARCH) above the
+  display-serif title, with an optional link on the right.
+  Pass n, label, title, and optionally more_url and more_text.
+{%- endcomment -%}
+<div class="sec__head">
+  <div>
+    <p class="label label--pen">&sect;{{ include.n }} &middot; {{ include.label }}</p>
+    <h2 class="sec__title">{{ include.title }}</h2>
+  </div>
+  {%- if include.more_url %}
+  <a class="sec__more" href="{{ include.more_url }}">{{ include.more_text }} &rarr;</a>
+  {%- endif %}
+</div>

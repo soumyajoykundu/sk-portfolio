@@ -1,13 +1,13 @@
 # Tutorials, invited talks and contributed presentations.
-# Add `url` (tutorial page), `slides`, `poster` or `video` to any entry.
+# Add `url`, `slides`, `poster` or `video` to any entry and buttons appear.
 
 tutorials:
   - title: "Uncertainty Quantification via Conformal Prediction"
-    venue: "ICVGIP 2026"
-    date: 2026
+    venue: "ICVGIP 2026, ISI Kolkata"
+    venue_url: https://icvgip.in/2026
+    date: Dec 2026
     length: "Three-hour tutorial"
-    # Paste the tutorial page and slide links here:
-    url:
+    url: https://soumyajoykundu.github.io/ICVGIP2026-CP-Tutorial-Page/
     slides:
     co_presenters: "Tanujit Chakraborty and Swarnadeep Datta"
     summary: >-
@@ -18,6 +18,7 @@ tutorials:
 invited:
   - title: "Probabilistic Modeling"
     venue: "Seminar on National Mathematics Day, Department of Statistics, Maulana Azad College"
+    venue_url: https://maulanaazadcollegekolkata.ac.in/
     date: Dec 2025
     slides: https://drive.google.com/file/d/1hOC-bQflA1naEdpGHk8ArFzmQyox1aEV/view?usp=sharing
 
@@ -30,11 +31,13 @@ invited:
 
   - title: "Data-driven Graph Construction: Unlocking Insights through Clustering and Spectral Partitioning"
     venue: "Data Science Seminar, Chennai Mathematical Institute"
+    venue_url: https://www.cmi.ac.in/
     date: Sep 2024
     slides: https://drive.google.com/file/d/1OrNqR5bXMewt99Ga-hEy_HBSrcNUl-iP/view?usp=sharing
 
   - title: "AI for Everyone: Bridging the Gap between Data and Decision-Making"
     venue: "Department of Statistics, Maulana Azad College"
+    venue_url: https://maulanaazadcollegekolkata.ac.in/
     date: Aug 2024
     slides: https://drive.google.com/file/d/1e-9U3eS0VTm5ejOgJcZKHPAl77-shdSA/view
 
@@ -47,5 +50,6 @@ contributed:
 
   - title: "Data-driven Graph Construction: Unlocking Insights through Clustering and Spectral Partitioning"
     venue: "Conference for Statistics and Programming in Clinical Research, Indian Association for Statistics in Clinical Trials (IASCT)"
+    venue_url: https://iasct.in/
     date: Sep 2024
     kind: "Poster presentation"

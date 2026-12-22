@@ -1,5 +1,5 @@
 # Work and research positions, newest first.
-# Set `current: true` to mark a position as ongoing.
+# `current: true` marks an ongoing position.
 
 - role: PhD Student & Junior Research Fellow
   org: Indian Institute of Science (IISc)
@@ -15,8 +15,10 @@
     encode attention and perception.
 
 - role: Research Assistant
-  org: ForeML Lab, Sorbonne University & Sorbonne Center for AI
+  org: ForeML Lab
   org_url: https://www.ctanujit.org/foreml-lab.html
+  unit: Sorbonne University & Sorbonne Center for AI
+  unit_url: https://scai.sorbonne-universite.fr/
   location: Abu Dhabi, UAE
   dates: Nov 2025 – Aug 2026
   advisors: "Dr. Tanujit Chakraborty"
@@ -27,8 +29,10 @@
     stability and long-horizon behaviour under structural uncertainty.
 
 - role: Junior Data Scientist
-  org: Datakulture, Sedin Technologies
+  org: Datakulture
   org_url: https://datakulture.com/
+  unit: Sedin Technologies
+  unit_url: https://sedintechnologies.com/
   location: Chennai, India
   dates: Jun 2025 – Jul 2026
   summary: >-
@@ -48,7 +52,7 @@
 
 - role: Research Associate
   org: Reserve Bank of India
-  org_url: https://www.rbi.org.in/home.aspx
+  org_url: https://www.rbi.org.in/
   unit: Department of Statistics and Information Management
   location: Chennai, India
   dates: May 2024 – Jul 2024
