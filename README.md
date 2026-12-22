@@ -14,10 +14,10 @@ else needs touching.
 ```
 _config.yml            Name, email, CV path, nav, social links
 _data/                 All site content
-  news.yml             Dated news, newest first (home shows the first five)
+  news.yml             Dated news, newest first (home shows the first six)
   publications.yml     Papers, grouped by `status:` accepted / review / preparation
   articles.yml         Non-refereed writing
-  research.yml         The four research themes and their card art
+  research.yml         The four research themes and which drawing each uses
   experience.yml       Positions held
   education.yml        Degrees
   projects.yml         Projects, grouped
@@ -29,14 +29,32 @@ _data/                 All site content
   skills.yml           Technical skills
   coursework.yml       Coursework by area
   highlights.yml       Home-page photo strip (empty = section hidden)
-_includes/             head, header, footer, social row, publication list
+_includes/
+  head.html            Meta tags, fonts, the no-flash theme script
+  header.html          Masthead, nav, light/dark toggle
+  sidebar.html         The sticky profile card
+  footer.html
+  publication-list.html
+  theme-art.html       Picks a research drawing by name
+  art/*.svg            The four drawings, inline so they follow the theme
 _layouts/              default.html, page.html
-assets/css/style.css   All styling, light and dark
-assets/img/themes/     The four research illustrations (SVG)
+assets/css/style.css   All styling, both themes
 index.html             Home
 research.html          Research, publications, projects, full news archive
 teaching.html          Tutorials, teaching, talks, awards, skills
 ```
+
+## Light and dark
+
+Both themes are first-class. The toggle in the masthead writes your choice to
+`localStorage`; with nothing stored the site follows your operating system. All
+colours are CSS custom properties defined at the top of `style.css` — change a
+value in `:root` for light, and in `:root[data-theme="dark"]` plus the
+`prefers-color-scheme` block for dark.
+
+The four research drawings are inline SVG rather than `<img>` files, which is
+what lets them pick up the theme colours. Their styling lives in the
+"Research illustrations" block near the end of `style.css`.
 
 ## Common edits
 
@@ -51,7 +69,12 @@ in the `text:` field, so links and `<strong>` are fine.
 uncomment the entries in `_data/highlights.yml`.
 
 **Add a Google Scholar or ORCID link.** Fill in `scholar:` or `orcid:` under
-`author:` in `_config.yml`. The icons are hidden while those fields are blank.
+`author:` in `_config.yml`. Both the sidebar and footer links are hidden while
+those fields are blank.
+
+**Use your own figure for a research theme.** Add
+`image: /assets/img/themes/whatever.png` to that theme in `_data/research.yml`
+and it replaces the drawing.
 
 **Give a project a thumbnail.** Add `image: /assets/img/projects/whatever.png`
 to its entry in `_data/projects.yml` and the layout switches to a two-column
@@ -65,13 +88,3 @@ bundle exec jekyll serve
 ```
 
 Then open <http://localhost:4000/sk-portfolio/>.
-
-## Notes
-
-- The four SVGs in `assets/img/themes/` are original line drawings and adapt to
-  dark mode on their own. Replace any of them with a figure from a paper by
-  pointing `image:` in `_data/research.yml` somewhere else.
-- The whole site responds to `prefers-color-scheme`, so it has a dark mode
-  without a toggle.
-- `assets/profile.jpg` is the compressed portrait. The original 10 MB PNG was
-  removed; keep large originals out of the repo.

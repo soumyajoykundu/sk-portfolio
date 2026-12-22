@@ -1,0 +1,55 @@
+<aside class="sidebar">
+  <div class="profile-card">
+
+    <img class="profile-photo"
+         src="{{ site.author.photo | relative_url }}"
+         alt="Portrait of {{ site.author.name }}"
+         width="320" height="400">
+
+    <h2 class="profile-name">{{ site.author.name }}</h2>
+    <p class="profile-title">{{ site.author.position }}</p>
+    <p class="profile-org">{{ site.author.department }}<br>{{ site.author.institution }}, {{ site.author.location }}</p>
+
+    <div class="profile-links">
+      <a href="mailto:{{ site.author.email }}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5v-13zm2.3.5 7.7 5.8L19.7 6H4.3zM20 7.6l-7.4 5.6a1 1 0 0 1-1.2 0L4 7.6V18h16V7.6z"/></svg>
+        Email
+      </a>
+
+      {%- if site.author.scholar %}
+      <a href="{{ site.author.scholar }}" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 1 8l11 6 9-4.9V16h2V8L12 2zM5 13.2V17c0 2.2 3.1 4 7 4s7-1.8 7-4v-3.8l-7 3.8-7-3.8z"/></svg>
+        Google Scholar
+      </a>
+      {%- endif %}
+
+      {%- if site.author.orcid %}
+      <a href="{{ site.author.orcid }}" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM8.3 17.5H6.6V8.9h1.7v8.6zM7.4 7.7a1 1 0 1 1 0-2.1 1 1 0 0 1 0 2.1zm5 9.8h-2.2V8.9h3.5c2.9 0 4.6 1.8 4.6 4.3s-1.7 4.3-4.6 4.3h-1.3zm.1-7.1v5.6h1.1c1.9 0 2.9-1.1 2.9-2.8s-1-2.8-2.9-2.8h-1.1z"/></svg>
+        ORCID
+      </a>
+      {%- endif %}
+
+      <a href="{{ site.author.github }}" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5A10.5 10.5 0 0 0 8.7 22c.5.1.7-.2.7-.5v-2c-2.9.6-3.5-1.3-3.5-1.3-.5-1.2-1.2-1.6-1.2-1.6-.9-.6.1-.6.1-.6 1 .1 1.6 1.1 1.6 1.1.9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.7-1.4-2.3-.3-4.8-1.2-4.8-5.2 0-1.2.4-2.1 1.1-2.9-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 2.9 1.1a9.9 9.9 0 0 1 5.2 0c2-1.4 2.9-1.1 2.9-1.1.6 1.5.2 2.6.1 2.9.7.8 1.1 1.7 1.1 2.9 0 4-2.5 4.9-4.8 5.2.4.3.7 1 .7 2v3c0 .3.2.6.7.5A10.5 10.5 0 0 0 12 1.5z"/></svg>
+        GitHub
+      </a>
+
+      <a href="{{ site.author.linkedin }}" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM3 9h4v12H3V9zm6.5 0h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.5 4.7 5.9V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21h-4V9z"/></svg>
+        LinkedIn
+      </a>
+    </div>
+
+    <a class="cv-button" href="{{ site.author.cv | relative_url }}" target="_blank" rel="noopener">
+      <span>Curriculum Vitae</span>
+      <span aria-hidden="true">&rarr;</span>
+    </a>
+
+    <div class="profile-contact">
+      <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a><br>
+      <a href="mailto:{{ site.author.email_alt }}">{{ site.author.email_alt }}</a>
+    </div>
+
+  </div>
+</aside>

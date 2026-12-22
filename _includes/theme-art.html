@@ -1,0 +1,12 @@
+{%- comment -%}
+  Draws a research theme's illustration.
+  Pass art="neuro" (or uncertainty / multimodal / forecasting).
+  To use your own figure instead, set `image:` on the theme in
+  _data/research.yml and the template shows that rather than calling this.
+{%- endcomment -%}
+{%- case include.art -%}
+{%- when 'neuro' -%}{% include art/neuro.svg %}
+{%- when 'uncertainty' -%}{% include art/uncertainty.svg %}
+{%- when 'multimodal' -%}{% include art/multimodal.svg %}
+{%- when 'forecasting' -%}{% include art/forecasting.svg %}
+{%- endcase -%}

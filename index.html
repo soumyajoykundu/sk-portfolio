@@ -3,93 +3,60 @@ layout: default
 ---
 
 <!-- ================================================================
-     INTRO
+     ABOUT
      ================================================================ -->
-<section class="intro">
-  <div class="wrap intro-grid">
+<section class="section" id="about">
+  <h2>About</h2>
 
-    <div class="intro-text">
-      <h1 class="intro-name">{{ site.author.name }}</h1>
-      <p class="intro-role">
-        {{ site.author.position }}, {{ site.author.department }}<br>
-        <a href="https://iisc.ac.in/" target="_blank" rel="noopener">{{ site.author.institution }}</a>, {{ site.author.location }}
-      </p>
+  <p>
+    I am a PhD student at the <a href="https://iisc.ac.in/" target="_blank" rel="noopener">Indian Institute of Science</a>,
+    Bengaluru, working in Brain, Computation and Data Science with
+    <strong>Prof. Sriram Ganapathy</strong> and <strong>Prof. S. P. Arun</strong>.
+  </p>
 
-      {% include social.html %}
+  <p>
+    Before IISc I read Data Science at the
+    <a href="https://www.cmi.ac.in/" target="_blank" rel="noopener">Chennai Mathematical Institute</a>
+    and Statistics at the University of Calcutta. Along the way I built multimodal
+    AI systems at Datakulture, worked on demand forecasting at ForeML Lab with
+    Dr. Tanujit Chakraborty, and spent a summer at the Reserve Bank of India
+    doing exchange-rate econometrics.
+  </p>
 
-      <div class="intro-bio">
-        <p>
-          I am a PhD student at the Indian Institute of Science, Bengaluru, working
-          in Brain, Computation and Data Science with
-          <strong>Prof. Sriram Ganapathy</strong> and <strong>Prof. S. P. Arun</strong>.
-        </p>
-        <p>
-          Before IISc I read Data Science at the Chennai Mathematical Institute and
-          Statistics at the University of Calcutta. Along the way I built multimodal
-          AI systems at Datakulture, worked on demand forecasting at ForeML Lab with
-          Dr. Tanujit Chakraborty, and spent a summer at the Reserve Bank of India
-          doing exchange-rate econometrics.
-        </p>
-        <p>
-          Most of what I work on comes back to a single question: how far can you
-          trust what a model tells you? Sometimes that looks like conformal
-          prediction, sometimes like putting physics into a neural network, and at
-          IISc it looks like trying to read attention out of a neural signal.
-        </p>
-      </div>
-    </div>
-
-    <aside class="intro-aside">
-      <img class="portrait"
-           src="{{ site.author.photo | relative_url }}"
-           alt="Portrait of {{ site.author.name }}"
-           width="320" height="400">
-
-      <div class="aside-block">
-        <h2>Contact</h2>
-        <p>
-          <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a><br>
-          <a href="mailto:{{ site.author.email_alt }}">{{ site.author.email_alt }}</a>
-        </p>
-      </div>
-
-      <div class="aside-block">
-        <h2>Elsewhere</h2>
-        <p class="aside-links">
-          <a href="https://iisc.ac.in/" target="_blank" rel="noopener">IISc</a>
-          <a href="https://www.cmi.ac.in/" target="_blank" rel="noopener">CMI</a>
-          <a href="{{ site.author.cv | relative_url }}" target="_blank" rel="noopener">CV</a>
-        </p>
-      </div>
-    </aside>
-
-  </div>
+  <p>
+    Most of what I work on comes back to a single question: how far can you trust
+    what a model tells you? Sometimes that looks like conformal prediction,
+    sometimes like putting physics into a neural network, and at IISc it looks
+    like trying to read attention out of a neural signal.
+  </p>
 </section>
 
 
 <!-- ================================================================
      RESEARCH THEMES
      ================================================================ -->
-<section class="band">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Research</h2>
-      <a class="section-more" href="{{ '/research/' | relative_url }}">Publications and projects <span aria-hidden="true">&rarr;</span></a>
-    </div>
+<section class="section" id="research">
+  <div class="section-head">
+    <h2>Research</h2>
+    <a class="section-more" href="{{ '/research/' | relative_url }}">Publications and projects &rarr;</a>
+  </div>
 
-    <div class="theme-grid">
-      {%- for theme in site.data.research %}
-      <a class="theme-card" href="{{ '/research/' | relative_url }}#{{ theme.id }}">
-        <div class="theme-art">
-          <img src="{{ theme.image | relative_url }}" alt="" width="400" height="240" loading="lazy">
-        </div>
-        <div class="theme-body">
-          <h3>{{ theme.title }}</h3>
-          <p>{{ theme.summary }}</p>
-        </div>
-      </a>
-      {%- endfor %}
-    </div>
+  <div class="research-grid">
+    {%- for theme in site.data.research %}
+    <a class="research-card" href="{{ '/research/' | relative_url }}#{{ theme.id }}">
+      <div class="research-art">
+        {%- if theme.image %}
+        <img src="{{ theme.image | relative_url }}" alt="" loading="lazy">
+        {%- else %}
+        {% include theme-art.html art=theme.art %}
+        {%- endif %}
+      </div>
+      <div class="research-caption">
+        <span>{{ theme.title }}</span>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </div>
+    </a>
+    {%- endfor %}
   </div>
 </section>
 
@@ -97,14 +64,14 @@ layout: default
 <!-- ================================================================
      LATEST NEWS
      ================================================================ -->
-<section class="wrap section">
+<section class="section" id="news">
   <div class="section-head">
     <h2>Latest News</h2>
-    <a class="section-more" href="{{ '/research/' | relative_url }}#news">All news <span aria-hidden="true">&rarr;</span></a>
+    <a class="section-more" href="{{ '/research/' | relative_url }}#news">All news &rarr;</a>
   </div>
 
   <ul class="news-list">
-    {%- for item in site.data.news limit: 5 %}
+    {%- for item in site.data.news limit: 6 %}
     <li class="news-item">
       <span class="news-date">{{ item.date }}</span>
       <span class="news-text">{{ item.text }}</span>
@@ -118,84 +85,93 @@ layout: default
      HIGHLIGHTS  (renders only once _data/highlights.yml has entries)
      ================================================================ -->
 {%- if site.data.highlights and site.data.highlights.size > 0 %}
-<section class="band">
-  <div class="wrap">
-    <div class="section-head"><h2>Highlights</h2></div>
-    <div class="highlight-strip">
-      {%- for shot in site.data.highlights %}
-      <figure class="highlight">
-        <img src="{{ shot.image | relative_url }}" alt="{{ shot.caption }}" loading="lazy">
-        <figcaption>{{ shot.caption }}</figcaption>
-      </figure>
-      {%- endfor %}
-    </div>
+<section class="section" id="highlights">
+  <h2>Highlights</h2>
+  <div class="highlight-strip">
+    {%- for shot in site.data.highlights %}
+    <figure class="highlight">
+      <img src="{{ shot.image | relative_url }}" alt="{{ shot.caption }}" loading="lazy">
+      <figcaption>{{ shot.caption }}</figcaption>
+    </figure>
+    {%- endfor %}
   </div>
 </section>
 {%- endif %}
 
 
 <!-- ================================================================
-     POSITIONS & EDUCATION
+     POSITIONS
      ================================================================ -->
-<section class="wrap section">
-  <div class="two-col">
+<section class="section" id="positions">
+  <h2>Positions</h2>
 
-    <div>
-      <div class="section-head"><h2>Positions</h2></div>
-      <ol class="timeline">
-        {%- for job in site.data.experience %}
-        <li class="timeline-item{% if job.current %} is-current{% endif %}">
-          <div class="timeline-dates">{{ job.dates }}</div>
-          <h3 class="timeline-role">{{ job.role }}</h3>
-          <div class="timeline-org">
-            {%- if job.org_url %}<a href="{{ job.org_url }}" target="_blank" rel="noopener">{{ job.org }}</a>
-            {%- else %}{{ job.org }}{% endif %}
-            {%- if job.unit %}<span class="timeline-unit">{{ job.unit }}</span>{% endif %}
-          </div>
-          {%- if job.advisors %}<div class="timeline-advisor">with {{ job.advisors }}</div>{% endif %}
-          <p>{{ job.summary }}</p>
-        </li>
-        {%- endfor %}
-      </ol>
-    </div>
-
-    <div>
-      <div class="section-head"><h2>Education</h2></div>
-      <ol class="timeline">
-        {%- for ed in site.data.education %}
-        <li class="timeline-item">
-          <div class="timeline-dates">{{ ed.dates }}</div>
-          <h3 class="timeline-role">{{ ed.degree }}</h3>
-          <div class="timeline-org">
-            {%- if ed.org_url %}<a href="{{ ed.org_url }}" target="_blank" rel="noopener">{{ ed.org }}</a>
-            {%- else %}{{ ed.org }}{% endif %}
-          </div>
-          {%- if ed.notes %}
-          <ul class="plain-list">
-            {%- for note in ed.notes %}<li>{{ note }}</li>{% endfor %}
-          </ul>
-          {%- endif %}
-        </li>
-        {%- endfor %}
-      </ol>
-
-      {%- if site.data.service and site.data.service.size > 0 %}
-      <div class="section-head section-head-tight"><h2>Service</h2></div>
-      <ol class="timeline">
-        {%- for s in site.data.service %}
-        <li class="timeline-item">
-          <div class="timeline-dates">{{ s.year }}</div>
-          <h3 class="timeline-role">{{ s.role }}</h3>
-          <div class="timeline-org">
-            {%- if s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.event }}</a>
-            {%- else %}{{ s.event }}{% endif %}
-            {%- if s.venue %}<span class="timeline-unit">{{ s.venue }}</span>{% endif %}
-          </div>
-        </li>
-        {%- endfor %}
-      </ol>
-      {%- endif %}
-    </div>
-
-  </div>
+  <ol class="timeline">
+    {%- for job in site.data.experience %}
+    <li class="timeline-item">
+      <div class="timeline-head">
+        <h3 class="timeline-role">{{ job.role }}</h3>
+        <span class="timeline-dates">{{ job.dates }}</span>
+      </div>
+      <div class="timeline-org">
+        {%- if job.org_url %}<a href="{{ job.org_url }}" target="_blank" rel="noopener">{{ job.org }}</a>
+        {%- else %}{{ job.org }}{% endif %}
+        {%- if job.unit %}<span class="timeline-unit">{{ job.unit }}</span>{% endif %}
+        {%- if job.location %}<span class="timeline-unit">{{ job.location }}</span>{% endif %}
+      </div>
+      {%- if job.advisors %}<div class="timeline-advisor">with {{ job.advisors }}</div>{% endif %}
+      <p>{{ job.summary }}</p>
+    </li>
+    {%- endfor %}
+  </ol>
 </section>
+
+
+<!-- ================================================================
+     EDUCATION & SERVICE
+     ================================================================ -->
+<section class="section" id="education">
+  <h2>Education</h2>
+
+  <ol class="timeline">
+    {%- for ed in site.data.education %}
+    <li class="timeline-item">
+      <div class="timeline-head">
+        <h3 class="timeline-role">{{ ed.degree }}</h3>
+        <span class="timeline-dates">{{ ed.dates }}</span>
+      </div>
+      <div class="timeline-org">
+        {%- if ed.org_url %}<a href="{{ ed.org_url }}" target="_blank" rel="noopener">{{ ed.org }}</a>
+        {%- else %}{{ ed.org }}{% endif %}
+        {%- if ed.location %}<span class="timeline-unit">{{ ed.location }}</span>{% endif %}
+      </div>
+      {%- if ed.notes %}
+      <ul class="plain-list">
+        {%- for note in ed.notes %}<li>{{ note }}</li>{% endfor %}
+      </ul>
+      {%- endif %}
+    </li>
+    {%- endfor %}
+  </ol>
+</section>
+
+{%- if site.data.service and site.data.service.size > 0 %}
+<section class="section" id="service">
+  <h2>Service</h2>
+
+  <ol class="timeline">
+    {%- for s in site.data.service %}
+    <li class="timeline-item">
+      <div class="timeline-head">
+        <h3 class="timeline-role">{{ s.role }}</h3>
+        <span class="timeline-dates">{{ s.year }}</span>
+      </div>
+      <div class="timeline-org">
+        {%- if s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.event }}</a>
+        {%- else %}{{ s.event }}{% endif %}
+        {%- if s.venue %}<span class="timeline-unit">{{ s.venue }}</span>{% endif %}
+      </div>
+    </li>
+    {%- endfor %}
+  </ol>
+</section>
+{%- endif %}

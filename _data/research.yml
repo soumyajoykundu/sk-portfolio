@@ -1,10 +1,14 @@
 # Research themes shown as cards on the home page and expanded on /research/.
-# `image` points at an SVG in assets/img/themes/. Swap any of them for a figure
-# from one of your own papers when you have one you like.
+#
+# `art` picks one of the built-in drawings (neuro, uncertainty, multimodal,
+# forecasting) in _includes/art/. They are inline SVG, so they follow the
+# light/dark theme. To use a figure from one of your own papers instead, add
+#   image: /assets/img/themes/whatever.png
+# to that theme and it is shown in place of the drawing.
 
 - id: neuro
   title: Brain, Computation & Data Science
-  image: /assets/img/themes/neuro.svg
+  art: neuro
   summary: >-
     My doctoral work at IISc sits between computational neuroscience and machine
     learning: using data-driven models to ask how neural signals encode
@@ -17,7 +21,7 @@
 
 - id: uq
   title: Statistical ML & Uncertainty Quantification
-  image: /assets/img/themes/uncertainty.svg
+  art: uncertainty
   summary: >-
     Prediction without a reliable error bar is half an answer. I work on
     distribution-free uncertainty quantification, mainly conformal prediction,
@@ -31,7 +35,7 @@
 
 - id: multimodal
   title: Multimodal & Vision–Language AI
-  image: /assets/img/themes/multimodal.svg
+  art: multimodal
   summary: >-
     Building systems that read images and text in the same representational
     space, from lightweight contrastive models to production pipelines for
@@ -44,7 +48,7 @@
 
 - id: forecasting
   title: Forecasting & Econometrics
-  image: /assets/img/themes/forecasting.svg
+  art: forecasting
   summary: >-
     Diffusion models for new-product demand, and time-series econometrics for
     macro-financial data. Both are about forecasting under uncertainty with

@@ -8,18 +8,22 @@ permalink: /research/
 <!-- ================================================================
      THEMES
      ================================================================ -->
-<section class="section">
-  <div class="section-head"><h2>Interests</h2></div>
+<section class="section" id="interests">
+  <h2>Interests</h2>
 
   {%- for theme in site.data.research %}
   <div class="theme-row" id="{{ theme.id }}">
     <div class="theme-row-art">
-      <img src="{{ theme.image | relative_url }}" alt="" width="400" height="240" loading="lazy">
+      {%- if theme.image %}
+      <img src="{{ theme.image | relative_url }}" alt="" loading="lazy">
+      {%- else %}
+      {% include theme-art.html art=theme.art %}
+      {%- endif %}
     </div>
     <div class="theme-row-body">
       <h3>{{ theme.title }}</h3>
       <p>{{ theme.summary }}</p>
-      {%- if theme.detail %}<p class="muted">{{ theme.detail }}</p>{% endif %}
+      {%- if theme.detail %}<p>{{ theme.detail }}</p>{% endif %}
     </div>
   </div>
   {%- endfor %}
@@ -30,24 +34,24 @@ permalink: /research/
      PUBLICATIONS
      ================================================================ -->
 <section class="section" id="publications">
-  <div class="section-head"><h2>Publications</h2></div>
+  <h2>Publications</h2>
 
-  <p class="muted note">
+  <p class="lede">
     A Google Scholar profile is on the way. Until then, this list is the
     complete and current one.
   </p>
 
-  <h3 class="status-head">Accepted</h3>
+  <h3 class="subhead">Accepted</h3>
   {% include publication-list.html status="accepted" %}
 
-  <h3 class="status-head">Under Review</h3>
+  <h3 class="subhead">Under Review</h3>
   {% include publication-list.html status="review" %}
 
-  <h3 class="status-head">In Preparation</h3>
+  <h3 class="subhead">In Preparation</h3>
   {% include publication-list.html status="preparation" %}
 
   {%- if site.data.articles and site.data.articles.size > 0 %}
-  <h3 class="status-head">Articles</h3>
+  <h3 class="subhead">Articles</h3>
   <ol class="pub-list">
     {%- for a in site.data.articles %}
     <li class="pub">
@@ -68,10 +72,10 @@ permalink: /research/
      PROJECTS
      ================================================================ -->
 <section class="section" id="projects">
-  <div class="section-head"><h2>Projects</h2></div>
+  <h2>Projects</h2>
 
   {%- for group in site.data.projects %}
-  <h3 class="status-head">{{ group.group }}</h3>
+  <h3 class="subhead">{{ group.group }}</h3>
   <div class="project-list">
     {%- for p in group.items %}
     <article class="project{% if p.image %} has-art{% endif %}">
@@ -83,8 +87,8 @@ permalink: /research/
       <div class="project-body">
         <h4>{{ p.title }}</h4>
         <div class="project-meta">
-          {%- if p.org %}<span>{{ p.org }}</span>{% endif %}
           {%- if p.dates %}<span>{{ p.dates }}</span>{% endif %}
+          {%- if p.org %}<span>{{ p.org }}</span>{% endif %}
         </div>
         <p>{{ p.summary }}</p>
         {%- if p.advisor %}<div class="project-advisor">Supervised by {{ p.advisor }}</div>{% endif %}
@@ -106,7 +110,7 @@ permalink: /research/
      NEWS ARCHIVE
      ================================================================ -->
 <section class="section" id="news">
-  <div class="section-head"><h2>News</h2></div>
+  <h2>News</h2>
   <ul class="news-list">
     {%- for item in site.data.news %}
     <li class="news-item">
